@@ -21,6 +21,7 @@ pyautogui.write("30211007")
 pyautogui.press("enter")
 
 # Passo 3: Importar a base de produtos pra cadastrar
+
 import pandas
 
 tabela = pandas.read_csv ("produtos.csv")
@@ -69,3 +70,4 @@ for linha in tabela.index:
         
     pyautogui.press("enter")    
     pyautogui.scroll(5000)  
+
